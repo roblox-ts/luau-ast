@@ -97,6 +97,7 @@ export const isSimple = makeGuard(
 );
 
 export const isSimplePrimitive = makeGuard(
+	luau.SyntaxKind.None,
 	luau.SyntaxKind.NilLiteral,
 	luau.SyntaxKind.TrueLiteral,
 	luau.SyntaxKind.FalseLiteral,
