@@ -11,6 +11,7 @@
 		"prepublishOnly": "npm run build",
 		"build": "tspc -b",
 		"build-watch": "tspc -b -w",
+		"test": "node --test tests/syntaxKind.test.cjs",
 		"eslint": "eslint \"src/**/*.ts\" --max-warnings 0"
 	},
 	"author": "",
